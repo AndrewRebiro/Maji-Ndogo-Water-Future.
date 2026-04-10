@@ -1,4 +1,4 @@
-# Maji-Ndogo-Water-Future.
+# Maji-Ndogo-Water-Future. SCM223-1310/2025
 git init
 git add Maji_Ndogo_Project_Progress.sql
 /*
